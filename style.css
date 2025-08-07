@@ -1,0 +1,157 @@
+body {
+  background-color: #000;
+  font-family: SF Pro Text, sans-serif;
+  height: 3000px;
+  width: 100vw;
+}
+
+h1 {
+  position: fixed;
+  left: 63%;
+  top: 35%;
+  transform: translate(-50%, -50%);
+  color: #f5f5f7;
+  font-size: 13vw;
+  width: 100%;
+}
+
+canvas {
+  position: fixed;
+  left: 50%;
+  top: 35%;
+  transform: translate(-50%, -50%);
+  aspect-ratio: 1068/600;
+  width: 100%;
+}
+
+/* Header principal como Apple */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 44px;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container del nav */
+.nav-container {
+  max-width: 1024px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 22px;
+}
+
+/* Logo de Apple */
+.apple-logo {
+  color: #f5f5f7;
+  font-weight: 400;
+  padding-left: 75px;
+  padding-top: 14px;
+}
+
+/* Lista principal del nav */
+nav ul {
+  display: flex;
+  flex-direction: row;
+  gap: 45px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+nav li {
+  display: flex;
+  align-items: center;
+}
+
+nav li a {
+  color: #f5f5f7;
+  text-decoration: none;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.33;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  transition: color 0.3s ease;
+  opacity: 0.8;
+}
+
+nav li a:hover {
+  opacity: 1;
+  color: #ffffff;
+}
+
+/* background nav*/
+
+.background_nav {
+  position: fixed;
+  min-width: 24px;
+  max-width: 500px;
+  left: 64%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0 2rem;
+  background: transparent;
+}
+
+.background_nav a {
+  color: #f5f5f7;
+  text-decoration: none;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.33;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  transition: color 0.3s ease;
+  opacity: 0.8;
+}
+
+/* Ícono de búsqueda */
+.search-icon {
+  color: #f5f5f7;
+  opacity: 0.8;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.search-icon:hover {
+  opacity: 1;
+}
+
+.background_header {
+  position: fixed;
+  font-size: 21px;
+  line-height: 24px;
+  margin-top: 6%;
+  width: 100%;
+}
+
+.background_title {
+  color: white;
+  font-size: 21px;
+  font-weight: bold;
+  position: relative;
+  left: 27%; /* Ajusta este valor para moverlo más o menos a la izquierda */
+}
+
+/*horizontal divider*/
+
+.horizontal-divider,
+.horizontal-divider * {
+  box-sizing: border-box;
+}
+.horizontal-divider {
+  background: rgba(255, 255, 255, 0.24);
+  height: 1px;
+  position: relative;
+}
